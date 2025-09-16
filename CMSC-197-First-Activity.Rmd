@@ -1,0 +1,13 @@
+---
+output: html_document
+
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+# **Title:** *My First Markdown File*
+## **Author:** *Christalie H. Pategara*
+## **Date:** *September 16, 2025*
+## **Github Account:** https://github.com/ChrisPy-Pata
